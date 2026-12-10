@@ -2,12 +2,13 @@
 
 Service Cloud : Omni-Channel, Digital Engagement (WhatsApp, messaging), ITSM, Email-to-Case, Help Agent, portails.
 
-66 skills, copie de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) au commit `431c50f6` (2026-11-20). Ne pas éditer à la main : régénéré par `scripts/sync.py`.
+69 skills, copie de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) au commit `17cd7cfd` (2026-12-09). Ne pas éditer à la main : régénéré par `scripts/sync.py`.
 
 Dépend de `sf-core` (socle), installé automatiquement avec ce plugin.
 
 | Skill | Description |
 |---|---|
+| `service-add-agents-to-contact-center-create` | Adds one or more agents (users) to a Contact Center (also known as Call Center). The action accepts user identifiers in multiple formats (User Id, Email, UserName, FirstName, LastN… |
 | `service-catalog-template-coordinate` | Single entry point for the Unified Catalog Service Process lifecycle in Salesforce — find and deploy Service Process templates, create a Service Process from scratch, activate one,… |
 | `service-concierge-portal-generate` | Deploys an Agentforce Concierge portal on an LWR Experience Cloud site: provisions the site, configures Concierge components, sets up branding, wires the agent, enables guest acces… |
 | `service-de-channel-activate` | Activate an Enhanced `MessagingChannel` (WhatsApp/Apple/Facebook/SMS/RCS) by PATCHing `MessagingChannelUsage.DeploymentStatus` from `Disabled` to `Provisioning` via the REST sobjec… |
@@ -20,7 +21,7 @@ Dépend de `sf-core` (socle), installé automatiquement avec ce plugin.
 | `service-digital-engagement-deployment-configure` | Configures Embedded Messaging Deployments for Messaging for In-App and Web (MIAW). Use when the user needs to create a new embedded messaging deployment from scratch using Connect … |
 | `service-digital-engagement-messaging-site-integrate` | Integrates a Messaging for In-App and Web (MIAW) Embedded Messaging chat widget into an Experience Cloud site by patching the site's LWR or Aura page bundle, deploying, publishing,… |
 | `service-e911-configure` | Use this skill when users want to set up and manage Service Cloud Voice (Native CCaaS / Thunderbird) Emergency Calling (E911). Trigger when users mention e911. |
-| `service-email-to-case-configure` | Use to configure Salesforce Email-to-Case headlessly via the Metadata API. Reads CaseSettings, applies the emailToCase config with updateMetadata, and verifies by re-reading. Also … |
+| `service-email-to-case-configure` | Use to configure Salesforce Email-to-Case headlessly via the Metadata API. Reads CaseSettings, applies the emailToCase config with a Metadata CRUD update, and verifies by re-readin… |
 | `service-helpagent-coordinate` | Use to set up, configure, ground, or go live with a Salesforce Help Agent (an Agentforce Service Agent in Service Cloud) via a guided four-checkpoint flow. Use whenever a user says… |
 | `service-itsm-agentic-setup-agent-runtime-access-assign` | Grant a user the runtime permissions an activated ITSM agent's actions need so the actions do not fail on permission errors. After a Fulfiller or Employee agent is activated, this … |
 | `service-itsm-agentic-setup-agentforce-coordinate` | Orchestrator for setting up Agentforce in Salesforce Service Cloud ITSM — Agentforce Studio enablement, the IT Service Fulfiller agent, the IT Service Employee agent, specialized e… |
@@ -72,5 +73,7 @@ Dépend de `sf-core` (socle), installé automatiquement avec ce plugin.
 | `service-omni-supervisor-config-deploy` | Use to stand up a headless Omni-Channel Supervisor Configuration by deploying the classic OmniSupervisorConfig (parent plus supervisor-user and queue companions) in one atomic Meta… |
 | `service-omni-supervisor-permset-assign` | Use to assign the Salesforce-shipped standard ContactCenterSupervisor PermissionSet (default) to N existing supervisor users via PermissionSetAssignment DML. Idempotent — SOQL dete… |
 | `service-omni-supervisor-surface-deploy` | Use to populate the Omni-Channel Supervisor action + tab surface on an existing OmniSupervisorConfig by inserting the standard OmniSupervisorConfigAction and OmniSupervisorConfigTa… |
-| `service-omni-supervisor-users-create` | Use to create N Omni-Channel supervisor users on a Salesforce org via Anonymous Apex, using the supervisor{i}.<suffix>@example.com pattern with SOQL-based idempotency (re-runs skip… |
+| `service-omni-supervisor-users-create` | Use to create N Omni-Channel supervisor users on a Salesforce org through H360 REST dispatch, using the supervisor{i}.<suffix>@example.com pattern with SOQL-based idempotency (re-r… |
 | `service-omni-work-skill-routing-configure` | Use to author an Omni WorkSkillRouting rule (field-based skill criteria): map a related-entity field value to a required Omni Skill (e.g. add the Voice skill when Case.Origin = Pho… |
+| `service-remove-agents-from-contact-center-assign` | Removes one or more agents (users) from a Contact Center (also known as Call Center). The action accepts user identifiers in multiple formats (User Id, Email, UserName, FirstName, … |
+| `service-voice-configuration-manage` | Lists, creates, updates, and deletes native Contact Center voice configurations (VoiceTelephonyDefinition) via the thb-voice-config Connect API. Also inspects a configuration's dia… |

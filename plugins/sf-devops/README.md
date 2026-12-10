@@ -2,7 +2,7 @@
 
 DevOps Center, pipelines, gestion des orgs (scratch, sandbox, Dev Hub, trials), packaging, post-copy sandbox.
 
-27 skills, copie de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) au commit `431c50f6` (2026-11-20). Ne pas éditer à la main : régénéré par `scripts/sync.py`.
+28 skills, copie de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) au commit `17cd7cfd` (2026-12-09). Ne pas éditer à la main : régénéré par `scripts/sync.py`.
 
 Dépend de `sf-core` (socle), installé automatiquement avec ce plugin.
 
@@ -21,7 +21,7 @@ Dépend de `sf-core` (socle), installé automatiquement avec ce plugin.
 | `dx-devops-test-suite-assignments-configure` | Recommends and manages DevOps Center test suite assignments for pipeline stages. Mode A analyzes a commit diff against assigned suite metadata to recommend relevant existing suites… |
 | `dx-devops-test-suite-run` | Runs DevOps Center test suites on a pipeline stage (Pre-Promote, Post-Promote, or Review event) end to end: triggers async execution via the Connect API after an explicit confirmat… |
 | `dx-devops-work-item-manage` | Use this skill to manage the full lifecycle of DevOps Center work items — list, create, update, commit changes, perform status transitions, and create pull requests. Update fields … |
-| `dx-lifecycle-center` | Lifecycle Center for DX Inspector and Builder Central. Four jobs: (A) list the orgs connected to DX Inspector; (B) connect a new org (sandbox or scratch, production, OrgFarm) as a … |
+| `dx-lifecycle-center` | Org connections and deploys for Builder Central. USE THIS SKILL FIRST for: connect a new org, add an org, connect a sandbox, production, or OrgFarm org, log in to another org, list… |
 | `dx-org-analyze` | Compare two Salesforce orgs side-by-side and produce a comparison report with drift score, or analyze a single org to produce an inventory covering metadata components, org permiss… |
 | `dx-org-devhub-configure` | Enable Dev Hub on a Salesforce org, view its status and scratch org allocation, or read its current DevHubSettings preferences, using the Salesforce CLI (sf). Use when someone want… |
 | `dx-org-manage` | Use to EXECUTE Salesforce org operations immediately via the sf CLI (this skill runs them, it does NOT generate scripts): create scratch orgs (from edition, definition file, snapsh… |
@@ -32,6 +32,7 @@ Dépend de `sf-core` (socle), installé automatiquement avec ce plugin.
 | `dx-org-trial-expiration-check` | Check when Salesforce orgs expire (or already expired) and what to do about it, for one org, the default org, or across all authenticated orgs, using the Salesforce CLI (sf). Use w… |
 | `dx-packaging-convert-1gp-to-2gp-create` | Use this skill when users want to convert a managed-released 1GP package to a 2GP package with `sf package convert`, verify the converted package version and its code coverage, and… |
 | `dx-packaging-move-to-2gp-migrate` | Use this skill when users want to finalize the irreversible, one-way Move-to-2GP cutover for a converted 1GP managed package — afterward, new major/minor 1GP versions can NEVER be … |
+| `dx-packaging-move-to-2gp-subscriber-migration-plan-generate` | Use this skill when an ISV partner has converted a 1GP managed package to 2GP with sf package convert and wants to migrate their subscriber orgs to the converted 2GP version. It fe… |
 | `dx-packaging-push-upgrade-configure` | Use this skill to plan, schedule, and monitor Salesforce package push upgrades from a Dev Hub. Finds subscriber orgs via the PackageSubscriber object, resolves and validates the ta… |
 | `dx-pkg-post-install-configure` | Use this skill to automate managed package post-install configuration. Package-agnostic — works with any managed package (LMA, FMA, work.com, Certinia, etc.). TRIGGER when: user in… |
 | `dx-scratch-def-configure` | Drafts or refines a schema-valid Salesforce DX scratch-def from natural language. Preview first (confirm card or refine diff); apply via this skill's helper only after consent that… |
