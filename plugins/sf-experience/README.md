@@ -2,7 +2,7 @@
 
 Experience Cloud, LWC avancé (migration, accessibilité, sécurité), LDS/GraphQL, UI bundles React, CMS, Commerce B2B, Mobile SDK.
 
-48 skills, copie de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) au commit `431c50f6` (2026-11-20). Ne pas éditer à la main : régénéré par `scripts/sync.py`.
+48 skills, copie de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) au commit `17cd7cfd` (2026-12-09). Ne pas éditer à la main : régénéré par `scripts/sync.py`.
 
 Dépend de `sf-core` (socle), installé automatiquement avec ce plugin.
 
@@ -54,5 +54,5 @@ Dépend de `sf-core` (socle), installé automatiquement avec ce plugin.
 | `experience-ui-bundle-salesforce-data-access` | MUST activate whenever a uiBundles/*/src/ project reads, writes, or displays Salesforce data — INCLUDING building a page, list, table, card grid, dashboard, or form that shows, fil… |
 | `experience-ui-bundle-site-generate` | MUST activate when the project contains a uiBundles/*/src/ directory and the task involves creating or configuring site infrastructure. Use this skill when creating or configuring … |
 | `mobile-apps-create` | The entry point for building any Salesforce native mobile app on iOS or Android. TRIGGER when the user says: \"build a Salesforce iOS app\", \"add Salesforce login to my Android ap… |
-| `mobile-platform-native-capabilities-integrate` | Build a Salesforce LWC that uses native mobile device capabilities — barcode scanner, biometrics, location, NFC, calendar, contacts, document scanner, geofencing, AR space capture,… |
+| `mobile-platform-native-capabilities-integrate` | Build a Salesforce LWC or a React web app / mobile companion app that uses native mobile device capabilities. LWC (Nimbus) path: barcode scanner, biometrics, location, NFC, calenda… |
 | `mobile-platform-offline-validate` | Review a Lightning Web Component for **mobile offline** compatibility — the Komaci offline static analyzer that pre-primes the data graph for Salesforce Mobile App Plus and Field S… |

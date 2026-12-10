@@ -2,13 +2,13 @@
 
 Socle commun : SOQL, retrieve/deploy, Apex et tests, Flow, génération de métadonnées, LWC, Lightning Types, Agent Script, documentation Salesforce. Installé automatiquement avec tout autre plugin sf-*.
 
-21 skills, copie de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) au commit `431c50f6` (2026-11-20). Ne pas éditer à la main : régénéré par `scripts/sync.py`.
+21 skills, copie de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) au commit `17cd7cfd` (2026-12-09). Ne pas éditer à la main : régénéré par `scripts/sync.py`.
 
 | Skill | Description |
 |---|---|
 | `agentforce-architecture-analyze` | Declared architecture snapshot for one Agentforce agent: planner, topics, actions, flows, Apex, prompt templates, and NGA plugins. Renders a human-readable architecture document an… |
-| `agentforce-generate` | Build, modify, audit, repair, optimize, debug, and deploy agents with Agentforce Agent Script. TRIGGER when: user creates, reviews, or changes .agent files or aiAuthoringBundle met… |
-| `automation-flow-generate` | Generate Salesforce Flows using the MCP tool execute_metadata_action. Use when the user asks to create, build, or generate a flow — including Screen, Autolaunched, Record-Triggered… |
+| `agentforce-generate` | Author, review, audit, repair, optimize, debug, and deploy Agentforce Agent Script (.agent) source and AiAuthoringBundle metadata. TRIGGER for source-code reviews and health checks… |
+| `automation-flow-generate` | Generate Salesforce Flows (Screen, Autolaunched, Record-Triggered, Scheduled; flow XML/metadata). For every flow task, generation included, headless-360 is the first preference: if… |
 | `design-systems-slds-apply` | Apply SLDS-compliant UI using the correct blueprints, styling hooks, utility classes, and icons. Use when building any UI that needs SLDS, choosing between Lightning Base Component… |
 | `experience-lwc-generate` | Lightning Web Components with PICKLES methodology and 165-point scoring. Use this skill when the user creates or edits LWC components, builds wire service patterns, or writes Jest … |
 | `platform-apex-anonymous-run` | Runs anonymous Apex against the connected org (.apex file or pasted snippet), capturing the debug log, surfacing errors. Triggers on \"run this anonymous apex\", \"execute this scr… |

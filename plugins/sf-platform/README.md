@@ -2,7 +2,7 @@
 
 Compléments plateforme au socle sf-core : sharing et OWD, rapports et list views, Code Analyzer et ApexGuru, chiffrement, gestion de données, métadonnées avancées, widgets, validation et migration SLDS.
 
-43 skills, copie de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) au commit `431c50f6` (2026-11-20). Ne pas éditer à la main : régénéré par `scripts/sync.py`.
+44 skills, copie de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) au commit `17cd7cfd` (2026-12-09). Ne pas éditer à la main : régénéré par `scripts/sync.py`.
 
 Dépend de `sf-core` (socle), installé automatiquement avec ce plugin.
 
@@ -34,9 +34,9 @@ Dépend de `sf-core` (socle), installé automatiquement avec ce plugin.
 | `platform-list-view-generate` | Use this skill when users need to create, generate, or validate Salesforce List View metadata. Trigger when users mention list views, filtered record lists, creating views, setting… |
 | `platform-manifest-generate` | Use to generate a package.xml (and optionally destructiveChanges.xml / Pre / Post) from a source dir, a component list, or org introspection. Trigger on 'generate a package.xml fro… |
 | `platform-mcp-tool-widget-coordinate` | Orchestrate object-based Lightning Type + HXL widget generation to render the output of a custom MCP server tool backed by an Apex Invocable Action. TRIGGER only when the prompt EX… |
-| `platform-metadata-discovery-get` | Use before creating, changing, or writing code against Salesforce metadata, to find out what already exists in the org with the right tool. Routes each question to metadata groundi… |
-| `platform-metadata-grounding-get` | Find metadata that already exists in a Salesforce org by meaning, when you do not know its exact API name. Use to find objects, fields, flows, Apex classes, picklist values, permis… |
-| `platform-policy-rule-generate` | THE skill for creating a Data Cloud / Data Governance access policy — authors and deploys a PolicyRuleDefinitionSet + PolicyRuleDefinition pair (CRUD) covering OLS, FLS, RLS, maski… |
+| `platform-metadata-discovery-get` | Find existing Salesforce metadata and explain org configuration. Use for questions about objects, fields, picklist values, relationships, permissions, and automation, and before cr… |
+| `platform-metadata-grounding-get` | Find Salesforce metadata by meaning and read how an org's fields, picklists, objects, permissions, or automation are configured. Use for Catalog-backed discovery and configuration … |
+| `platform-policy-rule-generate` | THE skill for creating a Data Cloud governance policy — authors and deploys a PolicyRuleDefinitionSet + PolicyRuleDefinition pair (CRUD) covering OLS, FLS, RLS, masking/transform, … |
 | `platform-report-generate` | Use when users create, generate, or validate Salesforce Lightning Report metadata (.report-meta.xml) — tabular, summary, matrix, or joined reports with columns, groupings, filters,… |
 | `platform-role-hierarchy-apply` | Bulk-realign an existing Salesforce UserRole hierarchy from an external org-chart artifact (PDF, xlsx, or plain-text list of role-and-parent pairs) in one admin-approved manifest. … |
 | `platform-salesforce-connect-adapter-generate` | Custom Apex adapter generation for Salesforce Connect — connects any external REST API to Salesforce as live, queryable External Objects without ETL or copying. TRIGGER when: conne… |
@@ -45,9 +45,10 @@ Dépend de `sf-core` (socle), installé automatiquement avec ce plugin.
 | `platform-sharing-rules-generate` | Use when users get, create, edit, delete, or retrieve Salesforce Sharing Rules metadata for record-level access. TRIGGER on sharing rules, record/criteria-based/role-based/guest-us… |
 | `platform-tracing-configure` | Generate EventSettings metadata to enable or disable Platform Tracing (TraceSpanEvent publishing) in Event Monitoring. Use this skill for any EventSettings enablePlatformTracing me… |
 | `platform-trial-org-create` | Use this skill to create a Salesforce trial, developer, or Trialforce org against an already-authenticated host org, the same way a developer/Trialforce web signup form provisions … |
-| `platform-trust-archive-manage` | ALWAYS USE THIS SKILL for anything involving Salesforce Archive (also called Trusted Services Archive) — search, view, unarchive, analyze, mask, and erase (RTBF) archived records v… |
+| `platform-trust-archive-manage` | ALWAYS USE THIS SKILL for Salesforce Archive (Trusted Services Archive): configure Archive, Import and Purge policies; estimate Archive/Purge policies; run existing policies now; s… |
 | `platform-validation-rule-generate` | Use this skill when users need to create, modify, or validate Salesforce Validation Rules. Trigger when users mention validation rules, field validation, data quality rules, formul… |
 | `platform-value-set-generate` | Use to create, generate, or validate a Salesforce GlobalValueSet (reusable picklist shared across fields) or customize a StandardValueSet (built-in picklists like Industry, Lead So… |
 | `platform-widget-generate` | Use this skill to author a complete HXL WidgetBundle (UEM body + schema.json + -meta.xml). TRIGGER when: user asks for a widget, mosaic, fragment, card, or rich UI surface for any … |
 | `sales-call-scoring-configure` | Configure, set up, or repair AI Call Scoring (a.k.a. Call Coaching / Coaching Competencies) on an ECI-enabled Salesforce org. Flips ECICallScoringEnabled via SOAP Metadata API, ena… |
+| `sales-partner-enablement-program-create` | Create a new Salesforce Partner Enablement Program via the Connect API using the Headless 360 MCP server. Converses naturally with the user about what the program and its tasks are… |
 | `tableau-next-asset-create` | Build and edit Tableau Next semantic models (SDMs), vizzes, and dashboards via MCP. TRIGGER when: building a semantic model or dashboard from CSV/Excel files; ingesting a flat file… |

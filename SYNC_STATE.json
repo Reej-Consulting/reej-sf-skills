@@ -1,8 +1,8 @@
 {
   "upstream_repo": "https://github.com/forcedotcom/sf-skills.git",
-  "upstream_commit": "431c50f69746c84c6348c19778b71d6ad257f696",
-  "upstream_commit_date": "2026-11-20",
-  "version": "2026.11.20",
+  "upstream_commit": "17cd7cfdf33347e1d2ae129e54e6c324b5cc080c",
+  "upstream_commit_date": "2026-12-09",
+  "version": "2026.12.9",
   "skills": {
     "afcc-setup-coordinate": "agentforce",
     "agentforce-architecture-analyze": "core",
@@ -59,6 +59,7 @@
     "dx-org-trial-expiration-check": "devops",
     "dx-packaging-convert-1gp-to-2gp-create": "devops",
     "dx-packaging-move-to-2gp-migrate": "devops",
+    "dx-packaging-move-to-2gp-subscriber-migration-plan-generate": "devops",
     "dx-packaging-push-upgrade-configure": "devops",
     "dx-pkg-post-install-configure": "devops",
     "dx-scratch-def-configure": "devops",
@@ -129,6 +130,7 @@
     "integration-eventing-subscription-configure": "integration",
     "life-sciences-fieldsalesrep-coordinate": "industries",
     "life-sciences-kam-coordinate": "industries",
+    "life-sciences-ordermanagement-configure": "industries",
     "life-sciences-prerequisites-validate": "industries",
     "life-sciences-territory-configure": "industries",
     "marketing-message-test": "platform",
@@ -200,6 +202,8 @@
     "platform-widget-generate": "platform",
     "sales-agentforce-pipeline-management-configure": "agentforce",
     "sales-call-scoring-configure": "platform",
+    "sales-partner-enablement-program-create": "platform",
+    "service-add-agents-to-contact-center-create": "service",
     "service-agentforce-channel-configure": "agentforce",
     "service-agentforce-contact-center-coordinate": "agentforce",
     "service-agentforce-human-escalation-configure": "agentforce",
@@ -269,6 +273,8 @@
     "service-omni-supervisor-surface-deploy": "service",
     "service-omni-supervisor-users-create": "service",
     "service-omni-work-skill-routing-configure": "service",
+    "service-remove-agents-from-contact-center-assign": "service",
+    "service-voice-configuration-manage": "service",
     "tableau-next-asset-create": "platform"
   }
 }
