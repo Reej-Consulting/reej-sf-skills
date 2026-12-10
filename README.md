@@ -1,6 +1,6 @@
 # reej-sf-skills — Marketplace Reej des skills Salesforce & Agentforce
 
-Miroir de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) (skills officiels Salesforce, licence Apache-2.0), **repackagé en un socle (`sf-core`) et 7 plugins par domaine** et **synchronisé chaque nuit**, auquel s'ajoutent les **skills maison Reej** (`reej-*`). Rien n'est écrit à la main dans `plugins/` : tout y est régénéré par `scripts/sync.py` ; les skills Reej vivent dans `reej-plugins/`.
+Miroir de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) (skills officiels Salesforce, licence Apache-2.0), **repackagé en un socle (`sf-core`) et 8 plugins par domaine** et **synchronisé chaque nuit**, auquel s'ajoutent les **skills maison Reej** (`reej-*`). Rien n'est écrit à la main dans `plugins/` : tout y est régénéré par `scripts/sync.py` ; les skills Reej vivent dans `reej-plugins/`.
 
 Pourquoi ce repo plutôt que le marketplace officiel ? Celui de Salesforce ne packageait que ~107 skills sur 227 au moment de la création, sans les skills Agentforce ni Data 360. Ici, tous les skills autonomes sont couverts, et l'on maîtrise le découpage et le rythme de mise à jour.
 
@@ -15,7 +15,8 @@ Pourquoi ce repo plutôt que le marketplace officiel ? Celui de Salesforce ne pa
 | `sf-service` | Omni-Channel, Digital Engagement, ITSM, Email-to-Case, Help Agent |
 | `sf-experience` | Experience Cloud, LWC avancé, UI bundles React, CMS, Commerce B2B, Mobile |
 | `sf-integration` | Connected Apps, CDC, Platform Events, OmniStudio |
-| `sf-industries` | Field Service, Consumer Goods, Education, Life Sciences, Health Cloud, Insurance, Nonprofit |
+| `sf-field-service` | Field Service : formulaires Data Capture, planification (policies, work rules, objectifs), app mobile |
+| `sf-industries` | Consumer Goods, Education, Life Sciences, Health Cloud, Insurance, Nonprofit |
 | `reej-design` | **Maison Reej** — maquettes HTML SLDS pour l'avant-vente et les ateliers (voir `reej-plugins/`) |
 | `reej-revenue` | **Maison Reej** — Revenue Cloud (RLM) sur projet client : modèle de données, Business APIs, Context Definitions, pricing, decision tables, CML (voir « Revenue Cloud » plus bas) |
 
@@ -106,7 +107,7 @@ Pas de mécanisme de marketplace à ce jour. Un skill s'ajoute individuellement 
 
 ### Combien de plugins installer ?
 
-Chaque plugin ajoute les descriptions de ses skills au contexte de chaque session, et au-delà d'un certain volume Claude ne voit plus que le nom des skills, sans leur description : il ne pense alors plus à les utiliser. D'où le socle `sf-core`, volontairement limité à ~20 skills choisis d'après l'usage réel : l'installer partout (portée utilisateur). Les plugins de domaine (`sf-agentforce`, `sf-platform`, `sf-service`, `sf-experience`, `sf-devops`, `sf-integration`, `sf-industries`) s'installent en portée **locale** (pour vous seul, dans le projet concerné), seulement là où la mission le justifie. Dans Claude Code, `/context` montre ce que les skills consomment.
+Chaque plugin ajoute les descriptions de ses skills au contexte de chaque session, et au-delà d'un certain volume Claude ne voit plus que le nom des skills, sans leur description : il ne pense alors plus à les utiliser. D'où le socle `sf-core`, volontairement limité à ~20 skills choisis d'après l'usage réel : l'installer partout (portée utilisateur). Les plugins de domaine (`sf-agentforce`, `sf-platform`, `sf-service`, `sf-field-service`, `sf-experience`, `sf-devops`, `sf-integration`, `sf-industries`) s'installent en portée **locale** (pour vous seul, dans le projet concerné), seulement là où la mission le justifie. Dans Claude Code, `/context` montre ce que les skills consomment.
 
 ## Revenue Cloud (RLM)
 
