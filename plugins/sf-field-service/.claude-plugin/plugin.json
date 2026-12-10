@@ -1,0 +1,24 @@
+{
+  "name": "sf-field-service",
+  "displayName": "Salesforce — Field Service",
+  "version": "2026.12.9",
+  "description": "Field Service : formulaires Data Capture (conception, édition, déploiement, migration), planification (scheduling policies, work rules, objectifs), configuration de base, objets et branding de l'application mobile. 11 skills, synchronisés depuis forcedotcom/sf-skills@17cd7cfd.",
+  "author": {
+    "name": "Reej Consulting (repackaging) — skills © Salesforce",
+    "url": "https://github.com/forcedotcom/sf-skills"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/forcedotcom/sf-skills",
+  "keywords": [
+    "salesforce",
+    "field service",
+    "fsl",
+    "scheduling",
+    "data capture",
+    "mobile"
+  ],
+  "skills": "./skills/",
+  "dependencies": [
+    "sf-core"
+  ]
+}
