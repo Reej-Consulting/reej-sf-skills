@@ -104,6 +104,12 @@ DOMAINS: dict[str, dict] = {
         "keywords": ["salesforce", "service cloud", "omni-channel", "digital engagement", "itsm", "messaging"],
         "match": [r"^service-"],
     },
+    "field-service": {
+        "displayName": "Salesforce — Field Service",
+        "description": "Field Service : formulaires Data Capture (conception, édition, déploiement, migration), planification (scheduling policies, work rules, objectifs), configuration de base, objets et branding de l'application mobile.",
+        "keywords": ["salesforce", "field service", "fsl", "scheduling", "data capture", "mobile"],
+        "match": [r"^field-service-"],
+    },
     "experience": {
         "displayName": "Salesforce — Experience, LWC & Mobile",
         "description": "Experience Cloud, LWC avancé (migration, accessibilité, sécurité), LDS/GraphQL, UI bundles React, CMS, Commerce B2B, Mobile SDK.",
@@ -118,9 +124,9 @@ DOMAINS: dict[str, dict] = {
     },
     "industries": {
         "displayName": "Salesforce — Industries",
-        "description": "Field Service, Consumer Goods, Education Cloud, Life Sciences, Health Cloud, Insurance, Nonprofit Cloud.",
-        "keywords": ["salesforce", "field service", "consumer goods", "education cloud", "life sciences", "health cloud", "insurance", "nonprofit"],
-        "match": [r"^field-service-", r"^consumer-goods-", r"^education-cloud-", r"^life-sciences-", r"^insurance-",
+        "description": "Consumer Goods, Education Cloud, Life Sciences, Health Cloud, Insurance, Nonprofit Cloud. Field Service a son propre plugin (sf-field-service).",
+        "keywords": ["salesforce", "consumer goods", "education cloud", "life sciences", "health cloud", "insurance", "nonprofit"],
+        "match": [r"^consumer-goods-", r"^education-cloud-", r"^life-sciences-", r"^insurance-",
                   r"^nonprofit-", r"^industries-"],  # industries- : skills Industries transverses ou Health Cloud
     },
 }
