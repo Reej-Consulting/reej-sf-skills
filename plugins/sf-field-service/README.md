@@ -2,7 +2,7 @@
 
 Field Service : formulaires Data Capture (conception, édition, déploiement, migration), planification (scheduling policies, work rules, objectifs), configuration de base, objets et branding de l'application mobile.
 
-11 skills, copie de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) au commit `17cd7cfd` (2026-12-09). Ne pas éditer à la main : régénéré par `scripts/sync.py`.
+11 skills, copie de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) au commit `b7627a93` (2026-12-11). Ne pas éditer à la main : régénéré par `scripts/sync.py`.
 
 Dépend de `sf-core` (socle), installé automatiquement avec ce plugin.
 

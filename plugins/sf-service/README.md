@@ -2,7 +2,7 @@
 
 Service Cloud : Omni-Channel, Digital Engagement (WhatsApp, messaging), ITSM, Email-to-Case, Help Agent, portails.
 
-69 skills, copie de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) au commit `17cd7cfd` (2026-12-09). Ne pas éditer à la main : régénéré par `scripts/sync.py`.
+70 skills, copie de [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) au commit `b7627a93` (2026-12-11). Ne pas éditer à la main : régénéré par `scripts/sync.py`.
 
 Dépend de `sf-core` (socle), installé automatiquement avec ce plugin.
 
@@ -40,6 +40,7 @@ Dépend de `sf-core` (socle), installé automatiquement avec ce plugin.
 | `service-itsm-agentic-setup-itsm-agentforce-permset-assign` | Resolve missing ITSM Intelligence invocable actions so a Fulfiller NGA agent can activate. Reads which of the three Core Fulfiller persona permsets (IncidentFulfiller, ProblemFulfi… |
 | `service-itsm-agentic-setup-uel-user-create` | Provision and enable a Unified Employee License (UEL) user in Salesforce with the full entity chain — User, Person Account, PersonContact, and Employee2 — through the Salesforce-ho… |
 | `service-itsm-channels-coordinate` | Top-level interactive coordinator for Employee Service (ITSM) channel setup. Presents menu of channel setup options (Portal, Teams, Slack) and delegates to the corresponding skill.… |
+| `service-itsm-coexist-configure` | Set up ITSM Coexist (ServiceNow) on a provisioned org (OrgFarm, sandbox or production) by walking the SF Go \"ITSM Coexist\" card through the sf CLI and REST APIs: IT Service enabl… |
 | `service-itsm-incident-mgmt-configure` | Reads and toggles the master Incident Management setting on a Salesforce ITSM org — the org-level switch that turns Incident Management on or off. Reads current state before writin… |
 | `service-itsm-incident-priority-configure` | Configures the Incident Priority Matrix for Salesforce ITSM through the sf CLI — enabling or disabling the matrix, shaping the Impact x Urgency grid that derives Priority on Incide… |
 | `service-itsm-slack-itservice-configure` | Configure the \"Set Up Self Service for Employees on Slack\" / \"Slack for Employee Service\" checklist for Employee Service (ITSM) on Slack — the employee side, covering the Slack… |
