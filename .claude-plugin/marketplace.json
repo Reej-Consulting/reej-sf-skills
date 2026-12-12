@@ -1,6 +1,6 @@
 {
   "name": "reej-salesforce",
-  "version": "2026.12.9",
+  "version": "2026.12.11",
   "description": "Marketplace Reej — skills Salesforce & Agentforce (miroir de forcedotcom/sf-skills, repackagé par domaine, synchro quotidienne) et skills maison Reej (reej-*).",
   "owner": {
     "name": "Reej Consulting"
@@ -25,8 +25,8 @@
     {
       "name": "sf-core",
       "source": "./plugins/sf-core",
-      "description": "Socle commun : SOQL, retrieve/deploy, Apex et tests, Flow, génération de métadonnées, LWC, Lightning Types, Agent Script, documentation Salesforce. Installé automatiquement avec tout autre plugin sf-*. 21 skills, synchronisés depuis forcedotcom/sf-skills@17cd7cfd.",
-      "version": "2026.12.9",
+      "description": "Socle commun : SOQL, retrieve/deploy, Apex et tests, Flow, génération de métadonnées, LWC, Lightning Types, Agent Script, documentation Salesforce. Installé automatiquement avec tout autre plugin sf-*. 21 skills, synchronisés depuis forcedotcom/sf-skills@b7627a93.",
+      "version": "2026.12.11",
       "keywords": [
         "salesforce",
         "soql",
@@ -41,8 +41,8 @@
     {
       "name": "sf-agentforce",
       "source": "./plugins/sf-agentforce",
-      "description": "Agentforce avancé (tests, observabilité, persona, migration Einstein Bots, canaux), Data 360 / Data Cloud, Models API. L'écriture d'Agent Script est dans sf-core. 16 skills, synchronisés depuis forcedotcom/sf-skills@17cd7cfd.",
-      "version": "2026.12.9",
+      "description": "Agentforce avancé (tests, observabilité, persona, migration Einstein Bots, canaux), Data 360 / Data Cloud, Models API. L'écriture d'Agent Script est dans sf-core. 20 skills, synchronisés depuis forcedotcom/sf-skills@b7627a93.",
+      "version": "2026.12.11",
       "keywords": [
         "salesforce",
         "agentforce",
@@ -55,8 +55,8 @@
     {
       "name": "sf-platform",
       "source": "./plugins/sf-platform",
-      "description": "Compléments plateforme au socle sf-core : sharing et OWD, rapports et list views, Code Analyzer et ApexGuru, chiffrement, gestion de données, métadonnées avancées, widgets, validation et migration SLDS. 44 skills, synchronisés depuis forcedotcom/sf-skills@17cd7cfd.",
-      "version": "2026.12.9",
+      "description": "Compléments plateforme au socle sf-core : sharing et OWD, rapports et list views, Code Analyzer et ApexGuru, chiffrement, gestion de données, métadonnées avancées, widgets, validation et migration SLDS. 45 skills, synchronisés depuis forcedotcom/sf-skills@b7627a93.",
+      "version": "2026.12.11",
       "keywords": [
         "salesforce",
         "apex",
@@ -70,8 +70,8 @@
     {
       "name": "sf-devops",
       "source": "./plugins/sf-devops",
-      "description": "DevOps Center, pipelines, gestion des orgs (scratch, sandbox, Dev Hub, trials), packaging, post-copy sandbox. 28 skills, synchronisés depuis forcedotcom/sf-skills@17cd7cfd.",
-      "version": "2026.12.9",
+      "description": "DevOps Center, pipelines, gestion des orgs (scratch, sandbox, Dev Hub, trials), packaging, post-copy sandbox. 28 skills, synchronisés depuis forcedotcom/sf-skills@b7627a93.",
+      "version": "2026.12.11",
       "keywords": [
         "salesforce",
         "devops",
@@ -84,8 +84,8 @@
     {
       "name": "sf-service",
       "source": "./plugins/sf-service",
-      "description": "Service Cloud : Omni-Channel, Digital Engagement (WhatsApp, messaging), ITSM, Email-to-Case, Help Agent, portails. 69 skills, synchronisés depuis forcedotcom/sf-skills@17cd7cfd.",
-      "version": "2026.12.9",
+      "description": "Service Cloud : Omni-Channel, Digital Engagement (WhatsApp, messaging), ITSM, Email-to-Case, Help Agent, portails. 70 skills, synchronisés depuis forcedotcom/sf-skills@b7627a93.",
+      "version": "2026.12.11",
       "keywords": [
         "salesforce",
         "service cloud",
@@ -98,8 +98,8 @@
     {
       "name": "sf-field-service",
       "source": "./plugins/sf-field-service",
-      "description": "Field Service : formulaires Data Capture (conception, édition, déploiement, migration), planification (scheduling policies, work rules, objectifs), configuration de base, objets et branding de l'application mobile. 11 skills, synchronisés depuis forcedotcom/sf-skills@17cd7cfd.",
-      "version": "2026.12.9",
+      "description": "Field Service : formulaires Data Capture (conception, édition, déploiement, migration), planification (scheduling policies, work rules, objectifs), configuration de base, objets et branding de l'application mobile. 11 skills, synchronisés depuis forcedotcom/sf-skills@b7627a93.",
+      "version": "2026.12.11",
       "keywords": [
         "salesforce",
         "field service",
@@ -112,8 +112,8 @@
     {
       "name": "sf-experience",
       "source": "./plugins/sf-experience",
-      "description": "Experience Cloud, LWC avancé (migration, accessibilité, sécurité), LDS/GraphQL, UI bundles React, CMS, Commerce B2B, Mobile SDK. 48 skills, synchronisés depuis forcedotcom/sf-skills@17cd7cfd.",
-      "version": "2026.12.9",
+      "description": "Experience Cloud, LWC avancé (migration, accessibilité, sécurité), LDS/GraphQL, UI bundles React, CMS, Commerce B2B, Mobile SDK. 48 skills, synchronisés depuis forcedotcom/sf-skills@b7627a93.",
+      "version": "2026.12.11",
       "keywords": [
         "salesforce",
         "lwc",
@@ -127,8 +127,8 @@
     {
       "name": "sf-integration",
       "source": "./plugins/sf-integration",
-      "description": "Connected Apps, Named Credentials, Change Data Capture, Platform Events, OmniStudio (OmniScript, FlexCards, Integration Procedures, DataRaptor). 12 skills, synchronisés depuis forcedotcom/sf-skills@17cd7cfd.",
-      "version": "2026.12.9",
+      "description": "Connected Apps, Named Credentials, Change Data Capture, Platform Events, OmniStudio (OmniScript, FlexCards, Integration Procedures, DataRaptor). 12 skills, synchronisés depuis forcedotcom/sf-skills@b7627a93.",
+      "version": "2026.12.11",
       "keywords": [
         "salesforce",
         "integration",
@@ -141,8 +141,8 @@
     {
       "name": "sf-industries",
       "source": "./plugins/sf-industries",
-      "description": "Consumer Goods, Education Cloud, Life Sciences, Health Cloud, Insurance, Nonprofit Cloud. Field Service a son propre plugin (sf-field-service). 23 skills, synchronisés depuis forcedotcom/sf-skills@17cd7cfd.",
-      "version": "2026.12.9",
+      "description": "Consumer Goods, Education Cloud, Life Sciences, Health Cloud, Insurance, Nonprofit Cloud. Field Service a son propre plugin (sf-field-service). 23 skills, synchronisés depuis forcedotcom/sf-skills@b7627a93.",
+      "version": "2026.12.11",
       "keywords": [
         "salesforce",
         "consumer goods",

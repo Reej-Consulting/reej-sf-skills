@@ -1,8 +1,8 @@
 {
   "name": "sf-platform",
   "displayName": "Salesforce — Platform & Apex",
-  "version": "2026.12.9",
-  "description": "Compléments plateforme au socle sf-core : sharing et OWD, rapports et list views, Code Analyzer et ApexGuru, chiffrement, gestion de données, métadonnées avancées, widgets, validation et migration SLDS. 44 skills, synchronisés depuis forcedotcom/sf-skills@17cd7cfd.",
+  "version": "2026.12.11",
+  "description": "Compléments plateforme au socle sf-core : sharing et OWD, rapports et list views, Code Analyzer et ApexGuru, chiffrement, gestion de données, métadonnées avancées, widgets, validation et migration SLDS. 45 skills, synchronisés depuis forcedotcom/sf-skills@b7627a93.",
   "author": {
     "name": "Reej Consulting (repackaging) — skills © Salesforce",
     "url": "https://github.com/forcedotcom/sf-skills"
