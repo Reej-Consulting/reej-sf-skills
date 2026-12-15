@@ -114,7 +114,7 @@ DOMAINS: dict[str, dict] = {
         "displayName": "Salesforce — Experience, LWC & Mobile",
         "description": "Experience Cloud, LWC avancé (migration, accessibilité, sécurité), LDS/GraphQL, UI bundles React, CMS, Commerce B2B, Mobile SDK.",
         "keywords": ["salesforce", "lwc", "experience cloud", "react", "cms", "commerce", "mobile"],
-        "match": [r"^experience-", r"^commerce-", r"^mobile-"],
+        "match": [r"^experience-", r"^commerce-", r"^mobile-", r"^agentic-mobile-"],
     },
     "integration": {
         "displayName": "Salesforce — Integration & OmniStudio",
